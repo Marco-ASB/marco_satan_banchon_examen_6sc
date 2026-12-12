@@ -1,4 +1,6 @@
+// Importa la librería principal de Material Design de Flutter.
 import 'package:flutter/material.dart';
+// Importa la pantalla de registro. que está en la carpeta diseno.
 import 'package:marco_satan_banchon_examen_6sc/diseno/login.dart';
 
 void main() {
@@ -8,7 +10,7 @@ void main() {
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
 
-  // This widget is the root of your application.
+  // Sobreescritura del método build para construir la aplicación.
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
