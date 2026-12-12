@@ -41,7 +41,7 @@ class _LoginScreenState extends State<LoginScreen> {
     final String contrasena = _contrasenaCtrl.text;
 
     // Verifica si el usuario y contraseña coinciden con los valores permitidos.
-    if (usuario == 'JUAN ROMERO' && contrasena == '1234') {
+    if (usuario == 'MARCO SATAN' && contrasena == '1234') {
       // Navega a la pantalla AplicacionScreen usando el Navigator (push).
       Navigator.push(
         context,
